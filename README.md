@@ -44,8 +44,3 @@ pip install -r requirements.txt
    ```bash
    python benchmark.py
    ```
-   
-## Status
-(Update 11/22)
-- Done so far: vault generator, mock server + client, breach script, benchmark
-- What's next: code documentation!!!
